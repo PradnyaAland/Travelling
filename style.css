@@ -1,0 +1,107 @@
+/* Background Image + Overlay */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    background: 
+      linear-gradient(rgba(0, 0, 50, 0.6), rgba(0, 0, 50, 0.6)),
+      url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container style */
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Small icon on top */
+.icon {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+/* Heading style */
+h2 {
+    color: #0A3D62;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    margin-top: 15px;
+    color: #1B1464;
+}
+
+/* Input fields */
+input[type=text], input[type=number] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 1.5px solid #A9CCE3;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+/* Remove number input arrows */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+/* Focus effect */
+input:focus {
+    border-color: #0A3D62;
+    outline: none;
+}
+
+/* Button style */
+button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    background-color: #0A3D62;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(10, 61, 98, 0.4);
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1B1464;
+    box-shadow: 0 8px 20px rgba(27, 20, 100, 0.6);
+}
+
+/* Result box */
+#result {
+    margin-top: 25px;
+    background: #d6eaf8;
+    color: #0A3D62;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(10, 61, 98, 0.2);
+    min-height: 60px;
+}
